@@ -33,14 +33,6 @@ public class User implements UserDetails {
     // No banco deve ser utilizado "ROLE_USER e/ou ROLE_ADMIN"
     // Inserir Construtor padrão, Construtor com email, password e roles
     // Getters e Setters
-    public String getRoles() {
-        return roles;
-    }
-    
-    public void setRoles(String roles) {
-        this.roles = roles;
-    }
-
     public User() {
     }
 
